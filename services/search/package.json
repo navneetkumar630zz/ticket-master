@@ -1,0 +1,12 @@
+{
+  "name": "@tm/search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "@opensearch-project/opensearch": "^3.10.0",
+    "@tm/shared": "^1.0.0",
+    "zod": "^4.6.7"
+  }
+}

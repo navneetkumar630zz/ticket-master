@@ -1,0 +1,33 @@
+{
+  "name": "ticket-master",
+  "version": "1.0.0",
+  "description": "Ticketmaster-style booking backend: Express microservices, Postgres, Redis, OpenSearch and Stripe",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "dev/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup-env.js",
+    "up": "docker compose up -d --build --wait",
+    "down": "docker compose down",
+    "seed": "docker compose run --rm migrate node scripts/seed.js",
+    "logs": "docker compose logs -f",
+    "test": "node --env-file=.env --test tests/*.test.js"
+  },
+  "author": "Navneet Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "ioredis": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "stripe": "^23.4.0"
+  }
+}

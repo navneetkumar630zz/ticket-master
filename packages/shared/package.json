@@ -1,0 +1,20 @@
+{
+  "name": "@tm/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "ioredis": "^6.2.0",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "stripe": "^23.4.0",
+    "zod": "^4.6.7"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./search": "./src/search-index.js"
+  }
+}

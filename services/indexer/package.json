@@ -1,0 +1,13 @@
+{
+  "name": "@tm/indexer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "@opensearch-project/opensearch": "^3.10.0",
+    "@tm/shared": "^1.0.0",
+    "pg": "^8.23.1",
+    "pg-logical-replication": "^2.7.0"
+  }
+}

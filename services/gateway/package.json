@@ -1,0 +1,12 @@
+{
+  "name": "@tm/gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "@tm/shared": "^1.0.0",
+    "http-proxy-middleware": "^4.2.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
